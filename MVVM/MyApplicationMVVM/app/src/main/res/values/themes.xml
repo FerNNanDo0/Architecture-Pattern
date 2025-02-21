@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApplicationMVVM" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <!-- Customize your light theme here. -->
+         <item name="colorPrimary">#1E7FCC</item>
+        <item name="colorSecondary">#0F3F65</item>
+        <item name="colorSecondaryVariant">#114A77</item>
+        <item name="colorAccent">#0E880E</item>
+    </style>
+
+    <style name="Theme.MyApplicationMVVM" parent="Base.Theme.MyApplicationMVVM" />
+</resources>
